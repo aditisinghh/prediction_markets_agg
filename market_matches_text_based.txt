@@ -1,0 +1,320 @@
+Market Matches - Text Based Matching
+Generated: 2025-11-23 17:04:08
+Total Matches: 21
+====================================================================================================
+
+1. Match (Score: 0.709, Method: fuzzy)
+   Kalshi Ticker: KXUNSEC-27JAN-RGRYN
+   Kalshi Title: Who will be the next Secretary-General of UN?
+   Kalshi URL: https://kalshi.com/markets/kxunsec-27jan-rgryn
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.709
+     - Token: 0.500
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+2. Match (Score: 0.709, Method: fuzzy)
+   Kalshi Ticker: KXUNSEC-27JAN-MMOT
+   Kalshi Title: Who will be the next Secretary-General of UN?
+   Kalshi URL: https://kalshi.com/markets/kxunsec-27jan-mmot
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.709
+     - Token: 0.500
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+3. Match (Score: 0.709, Method: fuzzy)
+   Kalshi Ticker: KXUNSEC-27JAN-MFER
+   Kalshi Title: Who will be the next Secretary-General of UN?
+   Kalshi URL: https://kalshi.com/markets/kxunsec-27jan-mfer
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.709
+     - Token: 0.500
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+4. Match (Score: 0.709, Method: fuzzy)
+   Kalshi Ticker: KXUNSEC-27JAN-AMOH
+   Kalshi Title: Who will be the next Secretary-General of UN?
+   Kalshi URL: https://kalshi.com/markets/kxunsec-27jan-amoh
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.709
+     - Token: 0.500
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+5. Match (Score: 0.709, Method: fuzzy)
+   Kalshi Ticker: KXUNSEC-27JAN-ABAR
+   Kalshi Title: Who will be the next Secretary-General of UN?
+   Kalshi URL: https://kalshi.com/markets/kxunsec-27jan-abar
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.709
+     - Token: 0.500
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+6. Match (Score: 0.684, Method: fuzzy)
+   Kalshi Ticker: KXSENATEMID-26-ALEV
+   Kalshi Title: Wil Andy Levin be the Democratic nominee for the Senate in Michigan?
+   Kalshi URL: https://kalshi.com/markets/kxsenatemid-26-alev
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.684
+     - Token: 0.250
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+7. Match (Score: 0.684, Method: fuzzy)
+   Kalshi Ticker: KXMI11D-26-DWOO
+   Kalshi Title: Wil Andy Levin be the Democratic nominee for MI-11?
+   Kalshi URL: https://kalshi.com/markets/kxmi11d-26-dwoo
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.684
+     - Token: 0.267
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+8. Match (Score: 0.684, Method: fuzzy)
+   Kalshi Ticker: KXMI11D-26-ALEV
+   Kalshi Title: Wil Andy Levin be the Democratic nominee for MI-11?
+   Kalshi URL: https://kalshi.com/markets/kxmi11d-26-alev
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.684
+     - Token: 0.267
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+9. Match (Score: 0.681, Method: fuzzy)
+   Kalshi Ticker: KXNEXTISRAELPM-45JAN01-YLEV
+   Kalshi Title: Will Yariv Levin be the next Prime Minister of Israel?
+   Kalshi URL: https://kalshi.com/markets/kxnextisraelpm-45jan01-ylev
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.681
+     - Token: 0.462
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+10. Match (Score: 0.676, Method: fuzzy)
+   Kalshi Ticker: KXBOND-30-HC
+   Kalshi Title: Will Henry Cavill be the next James Bond?
+   Kalshi URL: https://kalshi.com/markets/kxbond-30-hc
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.676
+     - Token: 0.308
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+11. Match (Score: 0.667, Method: fuzzy)
+   Kalshi Ticker: KXNEXTSTATE-29-ROBR
+   Kalshi Title: Who will be Trump's next Secretary of State?
+   Kalshi URL: https://kalshi.com/markets/kxnextstate-29-robr
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.667
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+12. Match (Score: 0.667, Method: fuzzy)
+   Kalshi Ticker: KXNEXTSTATE-29-RGRE
+   Kalshi Title: Who will be Trump's next Secretary of State?
+   Kalshi URL: https://kalshi.com/markets/kxnextstate-29-rgre
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.667
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+13. Match (Score: 0.667, Method: fuzzy)
+   Kalshi Ticker: KXNEXTSTATE-29-NONE
+   Kalshi Title: Who will be Trump's next Secretary of State?
+   Kalshi URL: https://kalshi.com/markets/kxnextstate-29-none
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.667
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+14. Match (Score: 0.667, Method: fuzzy)
+   Kalshi Ticker: KXNEXTSTATE-29-MWAL
+   Kalshi Title: Who will be Trump's next Secretary of State?
+   Kalshi URL: https://kalshi.com/markets/kxnextstate-29-mwal
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.667
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+15. Match (Score: 0.667, Method: fuzzy)
+   Kalshi Ticker: KXNEXTSTATE-29-BHAG
+   Kalshi Title: Who will be Trump's next Secretary of State?
+   Kalshi URL: https://kalshi.com/markets/kxnextstate-29-bhag
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.667
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+16. Match (Score: 0.667, Method: fuzzy)
+   Kalshi Ticker: KXLUCASFILM-27-KFEI
+   Kalshi Title: Will Kevin Feige be the next President of Lucasfilm?
+   Kalshi URL: https://kalshi.com/markets/kxlucasfilm-27-kfei
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.667
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+17. Match (Score: 0.660, Method: fuzzy)
+   Kalshi Ticker: KXNEXTUKPM-30-AT
+   Kalshi Title: Will Andrew Tate be the next Prime Minister of United Kingdom?
+   Kalshi URL: https://kalshi.com/markets/kxnextukpm-30-at
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.660
+     - Token: 0.333
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+18. Match (Score: 0.660, Method: fuzzy)
+   Kalshi Ticker: KXNEXTUKPM-30-ABUR
+   Kalshi Title: Will Andy Burnham be the next Prime Minister of United Kingdom?
+   Kalshi URL: https://kalshi.com/markets/kxnextukpm-30-abur
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.660
+     - Token: 0.429
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+19. Match (Score: 0.657, Method: fuzzy)
+   Kalshi Ticker: KXBOND-30-JAC
+   Kalshi Title: Will Jack Lowden be the next James Bond?
+   Kalshi URL: https://kalshi.com/markets/kxbond-30-jac
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.657
+     - Token: 0.308
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+20. Match (Score: 0.652, Method: fuzzy)
+   Kalshi Ticker: KXNEXTSPEAKER-31-SSCA
+   Kalshi Title: Will Steve Scalise be the next Speaker of the House?
+   Kalshi URL: https://kalshi.com/markets/kxnextspeaker-31-ssca
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.652
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
+21. Match (Score: 0.651, Method: fuzzy)
+   Kalshi Ticker: KXNEXTSPEAKER-31-JJOR
+   Kalshi Title: Will Jim Jordan be the next Speaker of the House?
+   Kalshi URL: https://kalshi.com/markets/kxnextspeaker-31-jjor
+   Polymarket Slug: will-andy-levin-be-the-next-secretary-of-labor
+   Polymarket Question: Will Andy Levin be the next Secretary of Labor?
+   Polymarket URL: https://polymarket.com/event/will-andy-levin-be-the-next-secretary-of-labor
+   Scores:
+     - Exact: 0.000
+     - Fuzzy: 0.651
+     - Token: 0.385
+     - Substring: 0.000
+
+----------------------------------------------------------------------------------------------------
+
